@@ -1,0 +1,5 @@
+.m2/
+node_modules/
+AppData/
+__pycache__/
+.env
